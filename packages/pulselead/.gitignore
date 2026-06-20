@@ -1,0 +1,12 @@
+.env
+data/*.parquet
+data/*.csv
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+strategy_spec.json
+*.egg-info/
+.pytest_cache/
